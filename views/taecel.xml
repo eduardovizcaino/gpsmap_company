@@ -1,0 +1,17 @@
+<odoo>
+    <record id="gps_devices_view_form" model="ir.ui.view">
+        <field name="name">gps_devices.form<</field>
+        <field name="model">gps_devices</field>
+        <field name="inherit_id" ref="gpsmap.gps_devices_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='port']" position="after">
+                <field name="economic_number"/>
+            </xpath>
+        </field>
+    </record>
+
+
+
+
+
+</odoo>
