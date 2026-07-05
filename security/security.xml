@@ -7,7 +7,7 @@
         </record>      
         
         <record id="fleet.fleet_rule_vehicle_visibility_manager" model="ir.rule">
-            <field name="domain_force">[('customer_id', 'in', user.partner_ids.ids)]</field>
+            <field name="domain_force">[('customer_id', 'in', user.customer_ids.ids)]</field>
         </record>
 
 
