@@ -1,7 +1,3 @@
 id,name,model_id/id,group_id/id,perm_read,perm_write,perm_create,perm_unlink
 access_gps_devices_manager,access_gps_devices_manager,model_gps_devices,fleet.fleet_group_manager,1,1,1,0
 access_gps_devices_user,access_gps_devices_user,model_gps_devices,fleet.fleet_group_user,1,1,1,0
-access_taecel_manager,access_taecel_manager,model_taecel,fleet.fleet_group_manager,1,1,1,1
-access_taecel_user,access_taecel_user,model_taecel,fleet.fleet_group_user,1,1,1,0
-access_taecel_product_manager,access_taecel_product_manager,model_taecel_product,fleet.fleet_group_manager,1,1,1,0
-access_taecel_product_user,access_taecel_product_user,model_taecel_product,fleet.fleet_group_user,1,1,1,0

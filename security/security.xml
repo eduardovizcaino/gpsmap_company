@@ -3,8 +3,10 @@
 
         <record id="fleet.fleet_rule_vehicle_visibility_user" model="ir.rule">
             <field name="domain_force">[('customer_id', 'in', user.partner_ids.ids)]</field>
-            <field name="domain_force">[]</field>
+            
         </record>      
+
+
 
 
 <!--
