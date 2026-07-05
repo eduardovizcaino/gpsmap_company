@@ -1,12 +1,14 @@
 <?xml version="1.0" ?>
 <odoo>
-
+       
         <record id="fleet.fleet_rule_vehicle_visibility_user" model="ir.rule">
-            <field name="domain_force">[('customer_id', 'in', user.partner_ids.ids)]</field>
+            <field name="domain_force">[('manager_id','=',user.id)]</field>
             
         </record>      
-
-
+        
+        <record id="fleet.fleet_rule_vehicle_visibility_manager" model="ir.rule">
+            <field name="domain_force">[('customer_id', 'in', user.partner_ids.ids)]</field>
+        </record>
 
 
 <!--

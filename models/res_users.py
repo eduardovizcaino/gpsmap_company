@@ -28,3 +28,10 @@ class res_users(models.Model):
 
         return res    
     
+    def _get_self_writable_fields(self):
+        fields = super()._get_self_writable_fields()
+        return fields + ['partner_ids']
+
+    def _get_self_readable_fields(self):
+        fields = super()._get_self_readable_fields()
+        return fields + ['partner_ids']        
